@@ -1,6 +1,7 @@
+
 # IFJ Community standalone deployment.
 # This is intentionally separate from the legacy D1 prototype in src/index.ts.
-name = "ifj-community-standalone"
+name = "ifj-community"
 main = "src/community/standalone-worker.mjs"
 compatibility_date = "2026-12-10"
 workers_dev = true
