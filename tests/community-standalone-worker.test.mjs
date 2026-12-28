@@ -70,7 +70,7 @@ test("standalone responses include baseline security headers", async () => {
 test("default Wrangler config targets standalone Community without D1", async () => {
   const { readFile } = await import("node:fs/promises");
   const config = await readFile(new URL("../wrangler.toml", import.meta.url), "utf8");
-  assert.match(config, /name\s*=\s*"ifj-community-standalone"/);
+  assert.match(config, /name\s*=\s*"ifj-community"/);
   assert.match(config, /main\s*=\s*"src\/community\/standalone-worker\.mjs"/);
   assert.match(config, /directory\s*=\s*"\.\/public"/);
   assert.doesNotMatch(config, /d1_databases|database_id/i);
